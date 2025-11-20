@@ -1,0 +1,19 @@
+{
+  "name": "gitea-cli-wrapper",
+  "version": "0.1.0",
+  "description": "Restricted tea wrapper for agents (Gitea CLI)",
+  "type": "commonjs",
+  "bin": {
+    "tea-wrapper": "./bin/tea-wrapper.js"
+  },
+  "scripts": {
+    "build:ts": "tsc",
+    "build:bun": "npm run build:ts && bun build bin/tea-wrapper.js --target=node --format=cjs --minify --banner.node='#!/usr/bin/env node' --outfile dist/tea-wrapper.js",
+    "build": "npm run build:ts"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.7.4",
+    "typescript": "^5.6.3"
+  }
+}
